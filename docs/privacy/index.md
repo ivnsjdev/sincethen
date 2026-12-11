@@ -33,7 +33,7 @@ complications on the same watch. We never receive any of it.
 | Your activities — name, category, icon, color, whether each is pinned or archived, its reminder interval, and when you created it | On your watch | No |
 | Each activity's completion history — the date and time of every completion, and the optional note you add to one | On your watch | No |
 | The categories you have created | On your watch | No |
-| Your settings — Sort by, Sort order, Theme, Text Size, the home screen layout, Done Now sound, Sound, and Log haptics | On your watch | No |
+| Your settings — Language, Sort by, Sort order, Theme, Text Size, the home screen layout, Done Now sound, Sound, and Log haptics | On your watch | No |
 | Upcoming reminders — the name of each activity with a reminder and when it is due, held by watchOS until delivered | On your watch | No |
 
 That is the complete list. SinceThen records what you log and nothing about how you use
@@ -49,6 +49,10 @@ use iCloud, CloudKit, or any other sync service, so your activities do not trave
 devices. It is a standalone watch app with no companion iPhone app, so it shares nothing
 with a phone. Your operating-system device backup may include SinceThen's data if you
 have chosen to back up the device.
+
+The **Language** you choose in the app is kept where SinceThen's complications can read it,
+so they appear in the same language. Like everything else in this table, it stays on your
+watch.
 
 ## Notes you write
 

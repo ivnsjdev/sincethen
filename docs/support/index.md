@@ -218,7 +218,14 @@ a **Done Now** action, so you can log it without opening it.
 
 ### Which languages does it support?
 
-SinceThen is currently in English.
+SinceThen is available in 32 languages: English, Chinese (Simplified and Traditional),
+Hindi, Spanish, French, Arabic, Bengali, Russian, Portuguese, Urdu, Japanese, German,
+Hebrew, Dutch, Turkish, Swedish, Danish, Norwegian, Ukrainian, Korean, Italian, Polish,
+Vietnamese, Thai, Indonesian, Greek, Czech, Finnish, Romanian, Hungarian and Malay.
+
+It follows your watch's language. To choose another, use **Settings → Language**; the
+reminders and complications change with it. **Automatic** goes back to your watch's
+language.
 
 ### I reinstalled and my activities are gone
 
